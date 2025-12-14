@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CollabStudy</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              primary: '#2563eb', // Blue 600
+              secondary: '#475569', // Slate 600
+              background: '#f8fafc', // Slate 50
+            },
+          },
+        },
+      };
+    </script>
+    <script type="importmap">
+      {
+        "imports": {
+          "react": "https://esm.sh/react@18.3.1",
+          "react/": "https://esm.sh/react@18.3.1/",
+          "react-dom": "https://esm.sh/react-dom@18.3.1",
+          "react-dom/client": "https://esm.sh/react-dom@18.3.1/client",
+          "react-router-dom": "https://esm.sh/react-router-dom@6.22.3",
+          "@tanstack/react-query": "https://esm.sh/@tanstack/react-query@5.28.4",
+          "axios": "https://esm.sh/axios@1.6.8",
+          "zustand": "https://esm.sh/zustand@4.5.2",
+          "zustand/middleware": "https://esm.sh/zustand@4.5.2/middleware",
+          "lucide-react": "https://esm.sh/lucide-react@0.363.0",
+          "react-hook-form": "https://esm.sh/react-hook-form@7.51.1",
+          "zod": "https://esm.sh/zod@3.22.4",
+          "@hookform/resolvers/zod": "https://esm.sh/@hookform/resolvers@3.3.4/zod",
+          "sonner": "https://esm.sh/sonner@1.4.3",
+          "date-fns": "https://esm.sh/date-fns@3.6.0",
+          "react-dom/": "https://aistudiocdn.com/react-dom@^19.2.0/",
+          "zustand/": "https://aistudiocdn.com/zustand@^5.0.8/",
+          "@hookform/resolvers/": "https://aistudiocdn.com/@hookform/resolvers@^5.2.2/",
+          "@tanstack/query-core": "https://aistudiocdn.com/@tanstack/query-core@^5.90.11"
+        }
+      }
+    </script>
+    <link rel="stylesheet" href="/index.css" />
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/index.tsx"></script>
+  </body>
+</html>
